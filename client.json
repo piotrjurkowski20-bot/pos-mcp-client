@@ -12,5 +12,5 @@
     "code"
   ],
   "token_endpoint_auth_method": "none",
-  "scope": "products.read offline_access"
+  "scope": "products.read products.write offline_access"
 }
